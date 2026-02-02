@@ -24,5 +24,43 @@ Built as a **1st-year cybersecurity learning project** using Python.
 - `re` (Regular Expressions)
 - `tkinter` (for GUI)
 
+🧠 What I Learned
+
+
+Basics of phishing detection
+
+URL parsing and validation
+
+Risk-based security analysis
+
+Python regular expressions
+
+Using Git and GitHub for version control
+
+
+🌱 Future Improvements
+
+
+Add machine learning model
+
+Browser extension version
+
+URL reputation API integration
+
+Improve GUI design
+
+Reduce false positives with smarter heuristics
+
+
+👩‍💻 Author
+
+
+Yashmita Sudhir
+
+1st Year | Cybersecurity Enthusiast
+
+GitHub: https://github.com/yashmita-sudhir
+
+
 
 
