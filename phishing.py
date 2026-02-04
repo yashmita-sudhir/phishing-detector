@@ -1,6 +1,6 @@
 import tkinter as tk
 from urllib.parse import urlparse
-import re
+import re#regular expression
 
 # ---------------- WHITELIST ----------------
 WHITELIST = [
@@ -15,7 +15,7 @@ WHITELIST = [
 # ------------- HELPER FUNCTIONS -------------
 
 def is_ip_address(domain):
-    ip_pattern = r"^\d{1,3}(\.\d{1,3}){3}$"
+    ip_pattern = r"^\d{1,3}(\.\d{1,3}){3}$"#way of representing ip address like 444.444.444etc
     return re.match(ip_pattern, domain)
 
 def is_whitelisted(domain):
